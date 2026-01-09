@@ -52,7 +52,7 @@ Follow these steps to get the project running locally:
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/job-board-react.git
+git clone https://github.com/SaajidMohammed/job-board.git
 cd job-board-react
 
 ```
